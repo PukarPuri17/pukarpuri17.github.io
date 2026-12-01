@@ -6,7 +6,7 @@ I'm a Computer Science graduate from St. Cloud State University (December 2026),
 
 ## What's on the site
 
-- **Experience:** supervisor roles in campus dining with Sodexo and Chartwells (Compass Group)
+- **Experience:** student supervisor in campus dining with Chartwells (Compass Group), and part-time concessions with Sodexo
 - **Projects:** including the [LLM Code Review Assistant](https://github.com/PukarPuri17/llm-code-reviewer), [SecureChat](https://github.com/PukarPuri17/securechatsystem) and a soccer match prediction engine
 - **Skills and education:** B.S. Computer Science, relevant coursework and tools
 - **Resume:** downloadable PDF
