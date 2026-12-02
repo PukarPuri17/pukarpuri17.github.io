@@ -259,8 +259,7 @@ strong { font-weight: 600; color: var(--text); }
 .project h4 { font-size: 1.05rem; font-weight: 600; }
 .project > p { margin-top: 10px; color: var(--text-muted); font-size: 15.5px; }
 .project .tags { margin-top: auto; padding-top: 18px; }
-.project-links { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
-
+.project-links { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .badge {
   flex-shrink: 0; padding: 3px 9px; border-radius: 6px;
   background: var(--accent-soft); color: var(--accent-text);

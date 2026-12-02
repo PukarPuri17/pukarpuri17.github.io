@@ -69,7 +69,8 @@
           <p class="hero-role">Software Developer · Data · QA · IT</p>
           <p class="hero-lede">
             Computer Science graduate from St. Cloud State University who builds software and proves it works:
-            web apps, data pipelines, encrypted networking and automated tests. Nearly four years of working in and
+            a live Spring Boot + React web app, the 73-test QA suite that checks it, an H-1B data pipeline with a
+            Tableau dashboard, and an Active Directory lab with scripted helpdesk runbooks. Nearly four years of working in and
             supervising campus dining teams taught me to stay calm under pressure and keep people moving. I'm open to
             <strong>software development</strong>, <strong>data</strong>, <strong>QA</strong> and <strong>IT</strong>
             roles, anywhere in the U.S.
@@ -77,6 +78,7 @@
           <div class="hero-actions">
             <a href="mailto:pukarpuri@gmail.com" class="btn btn-primary">Email me</a>
             <a href="Pukar_Puri_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Resume (PDF)</a>
+            <a href="https://job-tracker-vwrn.onrender.com" class="btn btn-ghost" target="_blank" rel="noopener">Live app</a>
             <a href="#projects" class="btn btn-ghost">See my projects</a>
           </div>
           <ul class="hero-links" aria-label="Profiles">
@@ -112,12 +114,13 @@
           stay calm when things break, explain a fix to someone who's frustrated, and keep a team moving.
         </p>
         <p>
-          On the technical side, I like building things end to end and testing them properly. I've built
-          a Flask web app that reviews code with a large language model, an encrypted multi-user chat server
-          with 22 automated tests, and a Python prediction engine with its own data pipeline and CI. In class
-          I've designed relational databases, run a multi-threaded C server on Google Cloud, and worked with
-          Active Directory, networking and Docker. I'm happy in software, data, QA or IT, wherever the
-          right opportunity is.
+          On the technical side, I like building things end to end and testing them properly. I built one
+          connected set of projects for the four kinds of roles I'm applying for: a data pipeline that cleans
+          U.S. Department of Labor H-1B filings, a Tableau dashboard that analyzes them, a Spring Boot + React
+          job tracker that uses the same data and runs live on the web, a QA suite that tests that app from
+          the outside (it caught 3 real bugs), and an Active Directory lab with scripted helpdesk runbooks.
+          Every project has automated tests, and the code is on GitHub. I'm happy in software, data, QA or IT,
+          wherever the right opportunity is.
         </p>
       </div>
     </section>
@@ -171,35 +174,113 @@
         <div class="featured">
           <article class="project project-featured">
             <div class="project-top">
-              <h3>LLM Code Review Assistant</h3>
-              <span class="badge">Python · Flask</span>
+              <h3>Job Application Tracker</h3>
+              <span class="badge">Live · Full stack</span>
             </div>
             <p>
-              A web app that reviews source code with a large language model API. Paste in code, pick the
-              language, and get structured feedback on bugs, security vulnerabilities, and code quality,
-              shown in color-coded panels.
+              A full-stack web app for tracking job applications from saved to offer, which also shows whether each company sponsors H-1B visas. It is live on the web.
             </p>
             <ul class="project-points">
-              <li>Flask REST backend with separate modules for the API call, response parsing, and session logging</li>
-              <li>Parses the model's reply into structured JSON for the HTML/CSS/JavaScript frontend</li>
-              <li>pytest unit and API integration tests with the external API mocked</li>
+              <li>Spring Boot REST API secured with Spring Security: session cookies, CSRF protection, BCrypt password hashing, and an ownership check on every query</li>
+              <li>PostgreSQL schema versioned with Flyway; React + TypeScript front end built with Vite</li>
+              <li>H-1B lookup across 21,116 employers from my data pipeline; 48 back-end and front-end tests in GitHub Actions; shipped as one Docker image on Render</li>
             </ul>
             <ul class="tags" aria-label="Technologies">
-              <li>Python</li><li>Flask</li><li>LLM API</li><li>JavaScript</li><li>pytest</li>
+              <li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li>
             </ul>
             <div class="project-links">
-              <a href="https://github.com/PukarPuri17/llm-code-reviewer" target="_blank" rel="noopener" class="link-arrow">View code</a>
+              <a href="https://job-tracker-vwrn.onrender.com" target="_blank" rel="noopener" class="link-arrow">Try the live app</a>
+              <a href="https://github.com/PukarPuri17/job-tracker" target="_blank" rel="noopener" class="link-arrow">View code</a>
             </div>
           </article>
-
+          <article class="project project-featured">
+            <div class="project-top">
+              <h3>Job Tracker QA Suite</h3>
+              <span class="badge">QA · Test automation</span>
+            </div>
+            <p>
+              Black-box test automation for the job tracker, written the way a QA engineer tests an app from the outside. It caught 3 real bugs.
+            </p>
+            <ul class="project-points">
+              <li>59 API tests with pytest + requests, including security checks for access control between users, CSRF, XSS and SQL injection</li>
+              <li>14 end-to-end Playwright tests using the Page Object Model and accessible locators</li>
+              <li>Locust load test: 25 concurrent users, 1,116 requests, 0 failures, p95 55 ms; every bug fixed with a regression test, all run in CI</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>pytest</li><li>Playwright</li><li>Locust</li><li>GitHub Actions</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/PukarPuri17/job-tracker-qa" target="_blank" rel="noopener" class="link-arrow">View code</a>
+            </div>
+          </article>
+          <article class="project project-featured">
+            <div class="project-top">
+              <h3>H-1B Sponsor Data Pipeline</h3>
+              <span class="badge">Data engineering</span>
+            </div>
+            <p>
+              A pipeline that turns U.S. Department of Labor H-1B filing records into a clean warehouse, to answer which employers sponsor entry-level tech roles, where, and at what salary.
+            </p>
+            <ul class="project-points">
+              <li>Extract-load-transform: Excel to Parquet, loaded into DuckDB, then SQL models for staging, facts and an entry-level sponsors mart</li>
+              <li>Processed 119,207 filings into 103,500 certified H-1B cases, handling impossible wages and 100-position blanket filings</li>
+              <li>Data-quality tests on the real warehouse plus an end-to-end test that GitHub Actions runs on every push and weekly</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li><li>DuckDB</li><li>SQL</li><li>Parquet</li><li>pytest</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/PukarPuri17/h1b-sponsor-pipeline" target="_blank" rel="noopener" class="link-arrow">View code</a>
+            </div>
+          </article>
+          <article class="project project-featured">
+            <div class="project-top">
+              <h3>Who Sponsors CS New Grads?</h3>
+              <span class="badge">Tableau · Analysis</span>
+            </div>
+            <p>
+              An interactive Tableau Public dashboard of entry-level H-1B sponsorship in tech, built from the pipeline above.
+            </p>
+            <ul class="project-points">
+              <li>Only 8.6% of certified tech H-1B filings (4,323 of 50,153) are entry level</li>
+              <li>1,991 employers filed entry-level tech applications, and 1,407 of them filed just once, so smaller companies matter for new grads</li>
+              <li>Level I software developers earn a median $112,000 vs $186,465 at Level IV</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Tableau</li><li>SQL</li><li>DuckDB</li><li>Data visualization</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://public.tableau.com/app/profile/pukar.puri/viz/h1b_entry_level_dashboard/WhoSponsorsCSNewGradsH-1BEntry-LevelTechJobsFY2026Q4" target="_blank" rel="noopener" class="link-arrow">Open the dashboard</a>
+              <a href="https://github.com/PukarPuri17/h1b-sponsor-dashboard" target="_blank" rel="noopener" class="link-arrow">View code</a>
+            </div>
+          </article>
+          <article class="project project-featured">
+            <div class="project-top">
+              <h3>Active Directory Home Lab</h3>
+              <span class="badge">IT · Windows Server</span>
+            </div>
+            <p>
+              A small company network built in VirtualBox to practice Windows Server administration and helpdesk work, all scripted in PowerShell.
+            </p>
+            <ul class="project-points">
+              <li>Windows Server 2022 domain with Active Directory and DNS; OUs, security groups and 20 users created from a CSV</li>
+              <li>Department file shares with NTFS permissions; Group Policy for mapped drives, screen lock and a logon banner</li>
+              <li>Ubuntu client joined to the domain with SSSD; PowerShell helpdesk runbooks for reset, unlock, onboarding and offboarding, tested end to end (15/15 checks)</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Active Directory</li><li>Windows Server</li><li>PowerShell</li><li>Group Policy</li><li>Linux</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/PukarPuri17/ad-home-lab" target="_blank" rel="noopener" class="link-arrow">View code</a>
+            </div>
+          </article>
           <article class="project project-featured">
             <div class="project-top">
               <h3>SecureChat</h3>
               <span class="badge">Python · Networking</span>
             </div>
             <p>
-              A real-time, multi-user chat system where every message travels over an encrypted channel,
-              with user registration and login.
+              A real-time, multi-user chat system where every message travels over an encrypted channel, with user registration and login.
             </p>
             <ul class="project-points">
               <li>RSA-2048 key exchange plus Fernet (AES + HMAC) encryption for every message, including login data</li>
@@ -213,44 +294,25 @@
               <a href="https://github.com/PukarPuri17/securechatsystem" target="_blank" rel="noopener" class="link-arrow">View code</a>
             </div>
           </article>
+        </div>
 
-          <article class="project project-featured">
-            <div class="project-top">
-              <h3>Soccer Match Prediction Engine</h3>
-              <span class="badge">Python · Data</span>
-            </div>
-            <p>
-              A reproducible engine that predicts soccer match outcomes and scores its own accuracy over time,
-              for club leagues and national teams.
-            </p>
-            <ul class="project-points">
-              <li>Data pipeline with web scrapers, table parsers, HTTP caching and dated JSON snapshots</li>
-              <li>Opponent-adjusted xG ratings, a Poisson score model with Dixon-Coles correction, and Elo ratings for national teams</li>
-              <li>Predictions scored with Brier score, log loss and calibration; pytest suite and GitHub Actions CI</li>
-            </ul>
-            <ul class="tags" aria-label="Technologies">
-              <li>Python</li><li>Statistics</li><li>JSON</li><li>pytest</li><li>GitHub Actions</li>
-            </ul>
-            <p class="project-note">Code available on request (private repository).</p>
+        <h3 class="subhead">More projects</h3>
+        <div class="project-grid">
+          <article class="project">
+            <h4>LLM Code Review Assistant</h4>
+            <p>Flask web app that sends code to a large language model API and shows structured feedback on bugs, security and quality; pytest tests with the API mocked.</p>
+            <ul class="tags"><li>Python</li><li>Flask</li><li>LLM API</li></ul>
+            <div class="project-links"><a href="https://github.com/PukarPuri17/llm-code-reviewer" target="_blank" rel="noopener" class="link-arrow">View code</a></div>
           </article>
-
-          <article class="project project-featured">
-            <div class="project-top">
-              <h3>Warehouse Management GUI</h3>
-              <span class="badge">Java · Team of 4</span>
-            </div>
-            <p>
-              A desktop warehouse app with separate login, client, clerk and manager screens, built as a
-              four-person team project.
-            </p>
-            <ul class="project-points">
-              <li>Screens driven by a state-transition table (finite state machine design)</li>
-              <li>Built the Wishlist state on my own: view, add, change and remove items, and place orders</li>
-              <li>Acceptance, regression and GUI smoke tests</li>
-            </ul>
-            <ul class="tags" aria-label="Technologies">
-              <li>Java</li><li>Swing</li><li>OOP</li><li>State machines</li>
-            </ul>
+          <article class="project">
+            <h4>Soccer Match Prediction Engine</h4>
+            <p>Scrapers with HTTP caching and dated snapshots, xG ratings, a Poisson model with Dixon-Coles correction, and predictions scored with Brier score and calibration. Code on request.</p>
+            <ul class="tags"><li>Python</li><li>Statistics</li><li>GitHub Actions</li></ul>
+          </article>
+          <article class="project">
+            <h4>Warehouse Management GUI</h4>
+            <p>Four-person Java desktop app driven by a state-transition table; I built the Wishlist state (view, add, change, remove items and place orders).</p>
+            <ul class="tags"><li>Java</li><li>Swing</li><li>State machines</li></ul>
           </article>
         </div>
 
@@ -299,21 +361,24 @@
           <div class="skill-group">
             <h3>IT &amp; Systems</h3>
             <ul class="tags">
-              <li>Troubleshooting</li><li>Windows</li><li>Linux</li><li>Active Directory</li><li>Networking (TCP/IP, SSH)</li>
-              <li>Docker</li><li>Cloud VPS (Oracle Cloud, Google Cloud)</li><li>Customer service</li><li>Training staff</li>
+              <li>Troubleshooting</li><li>Windows Server</li><li>Active Directory</li><li>Group Policy</li><li>DNS</li>
+              <li>PowerShell</li><li>Linux</li><li>Networking (TCP/IP, SSH)</li><li>Docker</li>
+              <li>Cloud VPS (Oracle Cloud, Google Cloud)</li><li>Customer service</li><li>Training staff</li>
             </ul>
           </div>
           <div class="skill-group">
             <h3>Languages</h3>
             <ul class="tags">
-              <li>Python</li><li>Java</li><li>JavaScript</li><li>C</li><li>C++</li><li>SQL</li><li>HTML/CSS</li>
+              <li>Python</li><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>C</li><li>C++</li><li>HTML/CSS</li>
             </ul>
           </div>
           <div class="skill-group">
             <h3>Frameworks &amp; Tools</h3>
             <ul class="tags">
-              <li>Flask</li><li>React</li><li>Next.js</li><li>Node.js</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li>
-              <li>Git &amp; GitHub</li><li>GitHub Actions</li><li>pytest</li><li>pandas</li><li>scikit-learn</li><li>JMP</li>
+              <li>Spring Boot</li><li>Spring Security</li><li>React</li><li>Flask</li><li>Node.js</li>
+              <li>PostgreSQL</li><li>DuckDB</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li><li>Tableau</li>
+              <li>pytest</li><li>Playwright</li><li>Locust</li><li>JUnit</li><li>Git &amp; GitHub</li><li>GitHub Actions</li>
+              <li>pandas</li><li>scikit-learn</li><li>JMP</li>
             </ul>
           </div>
           <div class="skill-group">
