@@ -51,17 +51,5 @@
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
     sections.forEach((s) => spy.observe(s));
-
-    // Gentle fade-in for cards as they scroll into view
-    const items = document.querySelectorAll('.job, .project, .skill-group, .edu-card');
-    const reveal = new IntersectionObserver((entries, obs) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          obs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    items.forEach((el) => { el.classList.add('reveal'); reveal.observe(el); });
   }
 })();

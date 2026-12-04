@@ -7,17 +7,17 @@
   <meta name="description" content="Pukar Puri is a Computer Science graduate from St. Cloud State University (December 2026) open to software development, data, QA and IT roles. Open to relocation anywhere in the U.S.">
   <meta name="author" content="Pukar Puri">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="theme-color" content="#14213d">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pukar Puri | Software, Data &amp; IT">
   <meta property="og:description" content="Computer Science graduate (Dec 2026) open to software development, data, QA and IT roles. Open to relocation.">
   <meta property="og:url" content="https://pukarpuri17.github.io/">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white'%3EPP%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white'%3EPP%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 
   <script>
@@ -64,22 +64,18 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-text">
-          <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to work · Graduating December 2026</p>
+          <p class="status">Open to work from February 2027</p>
           <h1>Pukar Puri</h1>
-          <p class="hero-role">Software Developer · Data · QA · IT</p>
+          <p class="hero-claim">I build software, then prove it works.</p>
           <p class="hero-lede">
-            Computer Science graduate from St. Cloud State University who builds software and proves it works:
-            a live Spring Boot + React web app, the 73-test QA suite that checks it, an H-1B data pipeline with a
-            Tableau dashboard, and an Active Directory lab with scripted helpdesk runbooks. Nearly four years of working in and
-            supervising campus dining teams taught me to stay calm under pressure and keep people moving. I'm open to
-            <strong>software development</strong>, <strong>data</strong>, <strong>QA</strong> and <strong>IT</strong>
-            roles, anywhere in the U.S.
+            Computer Science graduate from St. Cloud State University, looking for software development, data,
+            QA or IT roles anywhere in the U.S. My main projects connect: the H-1B data I clean feeds a dashboard
+            and a live web app, and a separate test suite checks that app from the outside.
           </p>
           <div class="hero-actions">
             <a href="mailto:pukarpuri@gmail.com" class="btn btn-primary">Email me</a>
             <a href="Pukar_Puri_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Resume (PDF)</a>
-            <a href="https://job-tracker-vwrn.onrender.com" class="btn btn-ghost" target="_blank" rel="noopener">Live app</a>
-            <a href="#projects" class="btn btn-ghost">See my projects</a>
+            <a href="https://job-tracker-vwrn.onrender.com" class="btn btn-ghost" target="_blank" rel="noopener">Try the live app</a>
           </div>
           <ul class="hero-links" aria-label="Profiles">
             <li><a href="https://www.linkedin.com/in/pukar-puri-pp2003" target="_blank" rel="noopener">
@@ -91,21 +87,33 @@
           </ul>
         </div>
 
-        <aside class="hero-card" aria-label="Quick facts">
-          <dl>
-            <div><dt>Open to</dt><dd>Software · Data · QA / Test Automation · IT</dd></div>
-            <div><dt>Degree</dt><dd>B.S. Computer Science, Dec 2026 · GPA 3.40</dd></div>
-            <div><dt>Location</dt><dd>St. Cloud, MN · Open to relocation</dd></div>
-            <div><dt>Work authorization</dt><dd>F-1 OPT from Feb 2027 · STEM OPT eligible</dd></div>
-          </dl>
-        </aside>
+        <figure class="flow" aria-labelledby="flow-caption">
+          <figcaption id="flow-caption">How my projects fit together</figcaption>
+          <ol class="flow-chain">
+            <li class="flow-source">U.S. Department of Labor H-1B filings<small>119,207 records</small></li>
+            <li><span class="flow-verb">cleaned by</span>
+              <a class="flow-node" href="#p-pipeline">Data pipeline<small>Python, DuckDB, SQL</small></a></li>
+            <li class="flow-split"><span class="flow-verb">feeds</span>
+              <a class="flow-node" href="#p-dashboard">Tableau dashboard<small>who sponsors new grads</small></a>
+              <a class="flow-node flow-live" href="#p-tracker">Job tracker<small><span class="live-dot" aria-hidden="true"></span>running live</small></a></li>
+            <li><span class="flow-verb">tested by</span>
+              <a class="flow-node" href="#p-qa">QA suite<small>73 tests, caught 3 bugs</small></a></li>
+          </ol>
+          <p class="flow-aside">Separate IT track: <a href="#p-adlab">Active Directory home lab</a></p>
+        </figure>
+      </div>
+      <div class="container">
+        <dl class="facts">
+          <div><dt>Degree</dt><dd>B.S. Computer Science, December 2026, GPA 3.40</dd></div>
+          <div><dt>Location</dt><dd>St. Cloud, MN, open to relocation</dd></div>
+          <div><dt>Work authorization</dt><dd>F-1 OPT from February 2027, STEM OPT eligible</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- About -->
     <section class="section" id="about">
       <div class="container narrow">
-        <p class="eyebrow">About</p>
         <h2>Technical skills, people skills</h2>
         <p>
           I've spent my college years doing two things at once: studying computer science and running
@@ -128,7 +136,6 @@
     <!-- Experience -->
     <section class="section section-alt" id="experience">
       <div class="container">
-        <p class="eyebrow">Experience</p>
         <h2>Where I've worked</h2>
 
         <ol class="timeline">
@@ -136,7 +143,7 @@
             <div class="job-head">
               <div>
                 <h3>Concessions Staff (part-time)</h3>
-                <p class="job-org">Sodexo · St. Cloud State University</p>
+                <p class="job-org">Sodexo, St. Cloud State University</p>
               </div>
               <p class="job-date">Sep 2026 – Present</p>
             </div>
@@ -149,7 +156,7 @@
             <div class="job-head">
               <div>
                 <h3>Student Supervisor</h3>
-                <p class="job-org">Chartwells (Compass Group) · St. Cloud State University</p>
+                <p class="job-org">Chartwells (Compass Group), St. Cloud State University</p>
               </div>
               <p class="job-date">Jan 2023 – Aug 2026</p>
             </div>
@@ -168,55 +175,17 @@
     <!-- Projects -->
     <section class="section" id="projects">
       <div class="container">
-        <p class="eyebrow">Projects</p>
         <h2>Things I've built</h2>
 
         <div class="featured">
-          <article class="project project-featured">
-            <div class="project-top">
-              <h3>Job Application Tracker</h3>
-              <span class="badge">Live · Full stack</span>
-            </div>
-            <p>
-              A full-stack web app for tracking job applications from saved to offer, which also shows whether each company sponsors H-1B visas. It is live on the web.
-            </p>
-            <ul class="project-points">
-              <li>Spring Boot REST API secured with Spring Security: session cookies, CSRF protection, BCrypt password hashing, and an ownership check on every query</li>
-              <li>PostgreSQL schema versioned with Flyway; React + TypeScript front end built with Vite</li>
-              <li>H-1B lookup across 21,116 employers from my data pipeline; 48 back-end and front-end tests in GitHub Actions; shipped as one Docker image on Render</li>
-            </ul>
-            <ul class="tags" aria-label="Technologies">
-              <li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://job-tracker-vwrn.onrender.com" target="_blank" rel="noopener" class="link-arrow">Try the live app</a>
-              <a href="https://github.com/PukarPuri17/job-tracker" target="_blank" rel="noopener" class="link-arrow">View code</a>
-            </div>
-          </article>
-          <article class="project project-featured">
-            <div class="project-top">
-              <h3>Job Tracker QA Suite</h3>
-              <span class="badge">QA · Test automation</span>
-            </div>
-            <p>
-              Black-box test automation for the job tracker, written the way a QA engineer tests an app from the outside. It caught 3 real bugs.
-            </p>
-            <ul class="project-points">
-              <li>59 API tests with pytest + requests, including security checks for access control between users, CSRF, XSS and SQL injection</li>
-              <li>14 end-to-end Playwright tests using the Page Object Model and accessible locators</li>
-              <li>Locust load test: 25 concurrent users, 1,116 requests, 0 failures, p95 55 ms; every bug fixed with a regression test, all run in CI</li>
-            </ul>
-            <ul class="tags" aria-label="Technologies">
-              <li>pytest</li><li>Playwright</li><li>Locust</li><li>GitHub Actions</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/PukarPuri17/job-tracker-qa" target="_blank" rel="noopener" class="link-arrow">View code</a>
-            </div>
-          </article>
-          <article class="project project-featured">
+          <article class="project project-featured" id="p-pipeline">
             <div class="project-top">
               <h3>H-1B Sponsor Data Pipeline</h3>
               <span class="badge">Data engineering</span>
+            
+              <div class="project-links">
+                <a href="https://github.com/PukarPuri17/h1b-sponsor-pipeline" target="_blank" rel="noopener" class="link-arrow">View code</a>
+              </div>
             </div>
             <p>
               A pipeline that turns U.S. Department of Labor H-1B filing records into a clean warehouse, to answer which employers sponsor entry-level tech roles, where, and at what salary.
@@ -229,14 +198,16 @@
             <ul class="tags" aria-label="Technologies">
               <li>Python</li><li>DuckDB</li><li>SQL</li><li>Parquet</li><li>pytest</li>
             </ul>
-            <div class="project-links">
-              <a href="https://github.com/PukarPuri17/h1b-sponsor-pipeline" target="_blank" rel="noopener" class="link-arrow">View code</a>
-            </div>
           </article>
-          <article class="project project-featured">
+          <article class="project project-featured" id="p-dashboard">
             <div class="project-top">
               <h3>Who Sponsors CS New Grads?</h3>
-              <span class="badge">Tableau · Analysis</span>
+              <span class="badge">Tableau, Analysis</span>
+            
+              <div class="project-links">
+                <a href="https://public.tableau.com/app/profile/pukar.puri/viz/h1b_entry_level_dashboard/WhoSponsorsCSNewGradsH-1BEntry-LevelTechJobsFY2026Q4" target="_blank" rel="noopener" class="link-arrow">Open the dashboard</a>
+                <a href="https://github.com/PukarPuri17/h1b-sponsor-dashboard" target="_blank" rel="noopener" class="link-arrow">View code</a>
+              </div>
             </div>
             <p>
               An interactive Tableau Public dashboard of entry-level H-1B sponsorship in tech, built from the pipeline above.
@@ -249,15 +220,58 @@
             <ul class="tags" aria-label="Technologies">
               <li>Tableau</li><li>SQL</li><li>DuckDB</li><li>Data visualization</li>
             </ul>
-            <div class="project-links">
-              <a href="https://public.tableau.com/app/profile/pukar.puri/viz/h1b_entry_level_dashboard/WhoSponsorsCSNewGradsH-1BEntry-LevelTechJobsFY2026Q4" target="_blank" rel="noopener" class="link-arrow">Open the dashboard</a>
-              <a href="https://github.com/PukarPuri17/h1b-sponsor-dashboard" target="_blank" rel="noopener" class="link-arrow">View code</a>
-            </div>
           </article>
-          <article class="project project-featured">
+          <article class="project project-featured" id="p-tracker">
+            <div class="project-top">
+              <h3>Job Application Tracker</h3>
+              <span class="badge">Live, Full stack</span>
+            
+              <div class="project-links">
+                <a href="https://job-tracker-vwrn.onrender.com" target="_blank" rel="noopener" class="link-arrow">Try the live app</a>
+                <a href="https://github.com/PukarPuri17/job-tracker" target="_blank" rel="noopener" class="link-arrow">View code</a>
+              </div>
+            </div>
+            <p>
+              A full-stack web app for tracking job applications from saved to offer, which also shows whether each company sponsors H-1B visas. It is live on the web.
+            </p>
+            <ul class="project-points">
+              <li>Spring Boot REST API secured with Spring Security: session cookies, CSRF protection, BCrypt password hashing, and an ownership check on every query</li>
+              <li>PostgreSQL schema versioned with Flyway; React + TypeScript front end built with Vite</li>
+              <li>H-1B lookup across 21,116 employers from my data pipeline; 48 back-end and front-end tests in GitHub Actions; shipped as one Docker image on Render</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li>
+            </ul>
+          </article>
+          <article class="project project-featured" id="p-qa">
+            <div class="project-top">
+              <h3>Job Tracker QA Suite</h3>
+              <span class="badge">QA, Test automation</span>
+            
+              <div class="project-links">
+                <a href="https://github.com/PukarPuri17/job-tracker-qa" target="_blank" rel="noopener" class="link-arrow">View code</a>
+              </div>
+            </div>
+            <p>
+              Black-box test automation for the job tracker, written the way a QA engineer tests an app from the outside. It caught 3 real bugs.
+            </p>
+            <ul class="project-points">
+              <li>59 API tests with pytest + requests, including security checks for access control between users, CSRF, XSS and SQL injection</li>
+              <li>14 end-to-end Playwright tests using the Page Object Model and accessible locators</li>
+              <li>Locust load test: 25 concurrent users, 1,116 requests, 0 failures, p95 55 ms; every bug fixed with a regression test, all run in CI</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>pytest</li><li>Playwright</li><li>Locust</li><li>GitHub Actions</li>
+            </ul>
+          </article>
+          <article class="project project-featured" id="p-adlab">
             <div class="project-top">
               <h3>Active Directory Home Lab</h3>
-              <span class="badge">IT · Windows Server</span>
+              <span class="badge">IT, Windows Server</span>
+            
+              <div class="project-links">
+                <a href="https://github.com/PukarPuri17/ad-home-lab" target="_blank" rel="noopener" class="link-arrow">View code</a>
+              </div>
             </div>
             <p>
               A small company network built in VirtualBox to practice Windows Server administration and helpdesk work, all scripted in PowerShell.
@@ -270,14 +284,15 @@
             <ul class="tags" aria-label="Technologies">
               <li>Active Directory</li><li>Windows Server</li><li>PowerShell</li><li>Group Policy</li><li>Linux</li>
             </ul>
-            <div class="project-links">
-              <a href="https://github.com/PukarPuri17/ad-home-lab" target="_blank" rel="noopener" class="link-arrow">View code</a>
-            </div>
           </article>
-          <article class="project project-featured">
+          <article class="project project-featured" id="p-securechat">
             <div class="project-top">
               <h3>SecureChat</h3>
-              <span class="badge">Python · Networking</span>
+              <span class="badge">Python, Networking</span>
+            
+              <div class="project-links">
+                <a href="https://github.com/PukarPuri17/securechatsystem" target="_blank" rel="noopener" class="link-arrow">View code</a>
+              </div>
             </div>
             <p>
               A real-time, multi-user chat system where every message travels over an encrypted channel, with user registration and login.
@@ -290,9 +305,6 @@
             <ul class="tags" aria-label="Technologies">
               <li>Python</li><li>Sockets</li><li>Threading</li><li>SQLite</li><li>Cryptography</li>
             </ul>
-            <div class="project-links">
-              <a href="https://github.com/PukarPuri17/securechatsystem" target="_blank" rel="noopener" class="link-arrow">View code</a>
-            </div>
           </article>
         </div>
 
@@ -355,7 +367,6 @@
     <!-- Skills -->
     <section class="section section-alt" id="skills">
       <div class="container">
-        <p class="eyebrow">Skills</p>
         <h2>What I work with</h2>
         <div class="skills">
           <div class="skill-group">
@@ -396,16 +407,15 @@
     <!-- Education -->
     <section class="section" id="education">
       <div class="container">
-        <p class="eyebrow">Education &amp; Training</p>
-        <h2>Education</h2>
+        <h2>Education and training</h2>
         <div class="edu-grid">
           <article class="edu-card">
             <div class="job-head">
               <div>
                 <h3>B.S. Computer Science</h3>
-                <p class="job-org">St. Cloud State University · St. Cloud, MN</p>
+                <p class="job-org">St. Cloud State University, St. Cloud, MN</p>
               </div>
-              <p class="job-date">Dec 2026 · GPA 3.40</p>
+              <p class="job-date">Dec 2026, GPA 3.40</p>
             </div>
             <p class="edu-label">Relevant coursework</p>
             <ul class="tags">
@@ -429,7 +439,6 @@
     <!-- Contact -->
     <section class="section contact" id="contact">
       <div class="container narrow center">
-        <p class="eyebrow">Contact</p>
         <h2>Let's talk</h2>
         <p>
           I'm actively applying for software development, data, QA and IT roles starting in February 2027,
@@ -448,7 +457,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p>© <span id="year">2026</span> Pukar Puri</p>
-      <a href="#top">Back to top ↑</a>
+      <a href="#top">Back to top</a>
     </div>
   </footer>
 
